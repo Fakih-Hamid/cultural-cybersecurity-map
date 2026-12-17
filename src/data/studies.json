@@ -1,0 +1,2322 @@
+{
+  "_readme": "Each study: countries (ISO 3166 numeric codes, as in world-atlas), findings, and optional 'scales' (Culture Map view). 'verification' says where the information comes from: 'abstract' = the paper's abstract was read; 'secondary' = reported by another publication citing the paper; 'fulltext' = full text read. Never add an unverified figure.",
+  "countries": {
+    "840": {
+      "name": "United States",
+      "iso2": "US"
+    },
+    "156": {
+      "name": "China",
+      "iso2": "CN"
+    },
+    "392": {
+      "name": "Japan",
+      "iso2": "JP"
+    },
+    "410": {
+      "name": "South Korea",
+      "iso2": "KR"
+    },
+    "643": {
+      "name": "Russia",
+      "iso2": "RU"
+    },
+    "250": {
+      "name": "France",
+      "iso2": "FR"
+    },
+    "784": {
+      "name": "United Arab Emirates",
+      "iso2": "AE"
+    },
+    "036": {
+      "name": "Australia",
+      "iso2": "AU"
+    },
+    "124": {
+      "name": "Canada",
+      "iso2": "CA"
+    },
+    "276": {
+      "name": "Germany",
+      "iso2": "DE"
+    },
+    "380": {
+      "name": "Italy",
+      "iso2": "IT"
+    },
+    "528": {
+      "name": "Netherlands",
+      "iso2": "NL"
+    },
+    "826": {
+      "name": "United Kingdom",
+      "iso2": "GB"
+    },
+    "356": {
+      "name": "India",
+      "iso2": "IN"
+    },
+    "376": {
+      "name": "Israel",
+      "iso2": "IL"
+    },
+    "484": {
+      "name": "Mexico",
+      "iso2": "MX"
+    },
+    "616": {
+      "name": "Poland",
+      "iso2": "PL"
+    },
+    "682": {
+      "name": "Saudi Arabia",
+      "iso2": "SA"
+    },
+    "752": {
+      "name": "Sweden",
+      "iso2": "SE"
+    },
+    "710": {
+      "name": "South Africa",
+      "iso2": "ZA"
+    },
+    "288": {
+      "name": "Ghana",
+      "iso2": "GH"
+    },
+    "586": {
+      "name": "Pakistan",
+      "iso2": "PK"
+    },
+    "634": {
+      "name": "Qatar",
+      "iso2": "QA"
+    },
+    "050": {
+      "name": "Bangladesh",
+      "iso2": "BD"
+    },
+    "372": {
+      "name": "Ireland",
+      "iso2": "IE"
+    },
+    "554": {
+      "name": "New Zealand",
+      "iso2": "NZ"
+    },
+    "756": {
+      "name": "Switzerland",
+      "iso2": "CH"
+    },
+    "120": {
+      "name": "Cameroon",
+      "iso2": "CM"
+    },
+    "566": {
+      "name": "Nigeria",
+      "iso2": "NG"
+    },
+    "364": {
+      "name": "Iran",
+      "iso2": "IR"
+    },
+    "788": {
+      "name": "Tunisia",
+      "iso2": "TN"
+    },
+    "422": {
+      "name": "Lebanon",
+      "iso2": "LB"
+    },
+    "032": {
+      "name": "Argentina",
+      "iso2": "AR"
+    },
+    "076": {
+      "name": "Brazil",
+      "iso2": "BR"
+    },
+    "170": {
+      "name": "Colombia",
+      "iso2": "CO"
+    },
+    "704": {
+      "name": "Vietnam",
+      "iso2": "VN"
+    },
+    "404": {
+      "name": "Kenya",
+      "iso2": "KE"
+    },
+    "834": {
+      "name": "Tanzania",
+      "iso2": "TZ"
+    },
+    "702": {
+      "name": "Singapore",
+      "iso2": "SG"
+    },
+    "040": {
+      "name": "Austria",
+      "iso2": "AT"
+    },
+    "818": {
+      "name": "Egypt",
+      "iso2": "EG"
+    },
+    "056": {
+      "name": "Belgium",
+      "iso2": "BE"
+    },
+    "100": {
+      "name": "Bulgaria",
+      "iso2": "BG"
+    },
+    "191": {
+      "name": "Croatia",
+      "iso2": "HR"
+    },
+    "196": {
+      "name": "Cyprus",
+      "iso2": "CY"
+    },
+    "203": {
+      "name": "Czechia",
+      "iso2": "CZ"
+    },
+    "208": {
+      "name": "Denmark",
+      "iso2": "DK"
+    },
+    "233": {
+      "name": "Estonia",
+      "iso2": "EE"
+    },
+    "246": {
+      "name": "Finland",
+      "iso2": "FI"
+    },
+    "300": {
+      "name": "Greece",
+      "iso2": "GR"
+    },
+    "348": {
+      "name": "Hungary",
+      "iso2": "HU"
+    },
+    "428": {
+      "name": "Latvia",
+      "iso2": "LV"
+    },
+    "440": {
+      "name": "Lithuania",
+      "iso2": "LT"
+    },
+    "442": {
+      "name": "Luxembourg",
+      "iso2": "LU"
+    },
+    "470": {
+      "name": "Malta",
+      "iso2": "MT"
+    },
+    "620": {
+      "name": "Portugal",
+      "iso2": "PT"
+    },
+    "642": {
+      "name": "Romania",
+      "iso2": "RO"
+    },
+    "703": {
+      "name": "Slovakia",
+      "iso2": "SK"
+    },
+    "705": {
+      "name": "Slovenia",
+      "iso2": "SI"
+    },
+    "724": {
+      "name": "Spain",
+      "iso2": "ES"
+    },
+    "344": {
+      "name": "Hong Kong",
+      "iso2": "HK"
+    },
+    "360": {
+      "name": "Indonesia",
+      "iso2": "ID"
+    },
+    "792": {
+      "name": "Turkey",
+      "iso2": "TR"
+    }
+  },
+  "studies": [
+    {
+      "id": "sawaya2017",
+      "short": "Sawaya et al. (2017)",
+      "citation": "Sawaya, Y., Sharif, M., Christin, N., et al. (2017). Self-Confidence Trumps Knowledge: A Cross-Cultural Study of Security Behavior. Proceedings of CHI 2017. ACM.",
+      "doi": "10.1145/3025453.3025926",
+      "topic": "Security behavior (SeBIS scale)",
+      "method": "Online survey, SeBIS scale translated into 7 languages",
+      "n": "3,500",
+      "countries": [
+        "156",
+        "250",
+        "392",
+        "410",
+        "643",
+        "840",
+        "784"
+      ],
+      "verification": "abstract",
+      "note": "Country list from a secondary source (Herbert et al. 2023). Per-country SeBIS scores still to be taken from the full text.",
+      "findings": [
+        "Self-confidence in one's security knowledge predicts behavior better than actual knowledge does.",
+        "Participants from Asian countries, especially Japan, report less secure behavior."
+      ]
+    },
+    {
+      "id": "harbach2016",
+      "short": "Harbach et al. (2016)",
+      "citation": "Harbach, M., De Luca, A., Malkin, N., & Egelman, S. (2016). Keep on Lockin' in the Free World: A Multi-National Comparison of Smartphone Locking. Proceedings of CHI 2016. ACM.",
+      "url": "https://research.google/pubs/keep-on-lockin-in-the-free-world-a-multi-national-comparison-of-smartphone-locking/",
+      "topic": "Smartphone locking",
+      "method": "Online survey",
+      "n": "8,286",
+      "countries": [
+        "036",
+        "124",
+        "276",
+        "380",
+        "392",
+        "528",
+        "826",
+        "840"
+      ],
+      "verification": "secondary",
+      "note": "Per-country rates (other than the extremes) and lock types still to be taken from the full text.",
+      "findings": [
+        "Locking rates range from 50% (Italy) to 76% (United Kingdom), median 68%.",
+        "Inconvenience is cited as a reason not to lock significantly more often in Australia, Germany, Italy, Japan and the Netherlands than in the US, Canada and the UK."
+      ]
+    },
+    {
+      "id": "herbert2023",
+      "short": "Herbert et al. (2023)",
+      "citation": "Herbert, F., Becker, S., et al. (2023). A World Full of Privacy and Security (Mis)conceptions? Findings of a Representative Survey in 12 Countries. Proceedings of CHI 2023. ACM.",
+      "doi": "10.1145/3544548.3581410",
+      "topic": "Security and privacy misconceptions",
+      "method": "Representative online survey",
+      "n": "12,351",
+      "countries": [
+        "156",
+        "276",
+        "826",
+        "356",
+        "376",
+        "380",
+        "484",
+        "616",
+        "682",
+        "752",
+        "840",
+        "710"
+      ],
+      "verification": "abstract",
+      "note": "Country list from a secondary source.",
+      "findings": [
+        "Users are mostly uncertain rather than holding outright misconceptions.",
+        "Some misconceptions are widespread across countries, such as the value of regular password changes.",
+        "Country of residence is the strongest predictor of misconceptions (end-to-end encryption, Wi-Fi, VPNs, malware…).",
+        "Estimates are higher in non-Western countries (China, India, Mexico, Saudi Arabia, South Africa). Germany is the reference and Israel is closest to it."
+      ]
+    },
+    {
+      "id": "chen2016",
+      "short": "Chen & Zahedi (2016)",
+      "citation": "Chen, Y., & Zahedi, F. M. (2016). Individuals' Internet Security Perceptions and Behaviors: Polycontextual Contrasts Between the United States and China. MIS Quarterly, 40(1), 205–222.",
+      "doi": "10.25300/MISQ/2016/40.1.09",
+      "topic": "Threat perception and coping (PMT)",
+      "method": "Survey, protection motivation theory (PMT)",
+      "n": "718 (one secondary source says 988, to be checked)",
+      "countries": [
+        "840",
+        "156"
+      ],
+      "verification": "abstract",
+      "findings": [
+        "Espoused culture moderates how threat perceptions and coping appraisals influence security behaviors.",
+        "The US and China diverge in how they form threat perceptions, and in seeking help and avoidance as coping responses."
+      ]
+    },
+    {
+      "id": "dinev2009",
+      "short": "Dinev et al. (2009)",
+      "citation": "Dinev, T., Goo, J., Hu, Q., & Nam, K. (2009). User behaviour towards protective information technologies: the role of national cultural differences. Information Systems Journal, 19(4), 391–412.",
+      "doi": "10.1111/j.1365-2575.2007.00289.x",
+      "topic": "Adoption of protective tools (anti-spyware)",
+      "method": "Survey, adoption model with cultural moderators",
+      "countries": [
+        "840",
+        "410"
+      ],
+      "verification": "abstract",
+      "findings": [
+        "Subjective norms (what people around you think) predict adoption intention in South Korea, but not in the US.",
+        "The effect of attitude toward protective technology is similar in both countries.",
+        "Awareness plays a much stronger role among US users."
+      ]
+    },
+    {
+      "id": "tembe2014",
+      "short": "Tembe et al. (2014)",
+      "citation": "Tembe, R., et al. (2014). Phishing in International Waters: Exploring Cross-national Differences in Phishing Conceptualizations between Chinese, Indian and American Samples. Proceedings of HotSoS 2014. ACM.",
+      "doi": "10.1145/2600176.2600178",
+      "url": "https://sos-vo.org/system/files/sos_files/Phishing_In_International_Waters.pdf",
+      "topic": "How people conceive of phishing",
+      "method": "Survey (Mechanical Turk for the US and India, direct recruitment in China)",
+      "n": "≈ 164 (counts differ between the slides and the table)",
+      "countries": [
+        "840",
+        "356",
+        "156"
+      ],
+      "verification": "secondary",
+      "note": "Results for China still to be taken from the full text.",
+      "findings": [
+        "About 90% of Americans and 63% of Indians describe phishing as information harvesting (US/India poster).",
+        "Participants weigh the padlock icon differently by country. The authors argue for culturally sensitive anti-phishing tools."
+      ]
+    },
+    {
+      "id": "halevi2017",
+      "short": "Halevi et al. (2017)",
+      "citation": "Halevi, T., Memon, N., Lewis, J., Kumaraguru, P., Arora, S., Dagar, N., Aloul, F., & Chen, J. (2017). Cultural and Psychological Factors in Cyber-Security. Journal of Mobile Multimedia, 13(1&2), 43–56. (Conference version: iiWAS 2016.)",
+      "url": "https://journals.riverpublishers.com/index.php/JMM/article/view/3787",
+      "topic": "Culture, self-efficacy and privacy",
+      "method": "Survey in 4 countries",
+      "countries": [
+        "840",
+        "356"
+      ],
+      "verification": "abstract",
+      "note": "The study covers 4 countries. Only the US and India are confirmed; the other 2 are to be checked in the full text.",
+      "findings": [
+        "Compares how culture affects behavior, self-efficacy and privacy attitude, relative to psychological and demographic variables.",
+        "Looks at what data people share online and how culture shapes those choices."
+      ]
+    },
+    {
+      "id": "crossler2019",
+      "short": "Crossler et al. (2019)",
+      "citation": "Crossler, R. E., Andoh-Baidoo, F. K., & Menard, P. (2019). Espoused cultural values as antecedents of individuals' threat and coping appraisal toward protective information technologies: Study of U.S. and Ghana. Information & Management, 56(5), 754–766.",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0378720616301021",
+      "topic": "Cultural values and protection motivation (PMT)",
+      "method": "Survey, PMT with individualism–collectivism and uncertainty avoidance",
+      "countries": [
+        "840",
+        "288"
+      ],
+      "verification": "secondary",
+      "note": "Findings not verified: to be added from the paper.",
+      "findings": [
+        "Studies how espoused cultural values (individualism–collectivism, uncertainty avoidance) shape threat and coping appraisal in the US and Ghana."
+      ]
+    },
+    {
+      "id": "john2023",
+      "short": "John & Polites (2023)",
+      "citation": "John, A., & Polites, G. (2023). IT Security and Espoused Cultural Values: A Comparative Analysis of Pakistan and the United States. AMCIS 2023 Proceedings.",
+      "url": "https://aisel.aisnet.org/amcis2023/sig_ccris/sig_ccris/2",
+      "topic": "Cultural values and coping (PMT)",
+      "method": "Survey, PMT",
+      "countries": [
+        "586",
+        "840"
+      ],
+      "verification": "secondary",
+      "note": "Findings not verified: to be added from the paper.",
+      "findings": [
+        "Examines how espoused cultural values shape the link between perceived coping efficacy and protective behavior in Pakistan and the US."
+      ]
+    },
+    {
+      "id": "hovav2012",
+      "short": "Hovav & D'Arcy (2012)",
+      "citation": "Hovav, A., & D'Arcy, J. (2012). Applying an extended model of deterrence across cultures: An investigation of information systems misuse in the U.S. and South Korea. Information & Management, 49(2), 99–110.",
+      "doi": "10.1016/j.im.2011.12.005",
+      "topic": "Deterrence of IS misuse at work",
+      "method": "Survey of US and Korean samples, deterrence theory",
+      "countries": [
+        "840",
+        "410"
+      ],
+      "verification": "abstract",
+      "note": "Which countermeasures differ, and the effect sizes, still to be taken from the full text.",
+      "findings": [
+        "The deterrent effect of some security countermeasures (security policies, security education/training/awareness programs, computer monitoring) differs between the US and South Korea.",
+        "Age and gender effects also differ between the two countries."
+      ]
+    },
+    {
+      "id": "connolly2019",
+      "short": "Connolly et al. (2019)",
+      "citation": "Connolly, L. Y., Lang, M., & Wall, D. S. (2019). Information Security Behavior: A Cross-Cultural Comparison of Irish and US Employees. Information Systems Management, 36(4), 306–322.",
+      "doi": "10.1080/10580530.2019.1651113",
+      "topic": "Employee compliance with security policies",
+      "method": "19 semi-structured interviews in organizations",
+      "n": "19 interviews",
+      "countries": [
+        "372",
+        "840"
+      ],
+      "verification": "abstract",
+      "findings": [
+        "US employees are more inclined to adopt formalized security policies and procedures, and show higher compliance and lower non-compliance than Irish employees.",
+        "Group-level non-compliance is a substantially greater problem in the Irish organizations observed.",
+        "The authors link the differences to uncertainty avoidance, power distance and individualism–collectivism."
+      ]
+    },
+    {
+      "id": "wang2011",
+      "short": "Wang, Norcie & Cranor (2011)",
+      "citation": "Wang, Y., Norcie, G., & Cranor, L. F. (2011). Who Is Concerned about What? A Study of American, Chinese and Indian Users' Privacy Concerns on Social Network Sites. Proceedings of TRUST 2011, LNCS 6740. Springer.",
+      "doi": "10.1007/978-3-642-21599-5_11",
+      "topic": "Privacy concerns on social networks",
+      "method": "Online survey",
+      "n": "924",
+      "countries": [
+        "840",
+        "156",
+        "356"
+      ],
+      "verification": "secondary",
+      "findings": [
+        "US users have the most privacy concerns about social networking sites, followed by Chinese users, then Indian users.",
+        "Chinese respondents are significantly more concerned about identity issues (fake names, impersonation).",
+        "Indian and Chinese respondents prefer targeted ads much more often than US respondents.",
+        "About a third of respondents find privacy settings hard to use."
+      ]
+    },
+    {
+      "id": "gyaisey2019",
+      "short": "Gyaisey et al. (2019)",
+      "citation": "Gyaisey, A. P., Boateng, R., Afful-Dadzie, A., & Owusu, A. (2019). Individuals' Internet Security Perceptions and Behaviors: Polycontextual Contrast Between Ghana and Nigeria. AMCIS 2019 Proceedings.",
+      "url": "https://aisel.aisnet.org/amcis2019/global_dev/global_dev/13",
+      "topic": "Threat perception and coping (replication of Chen & Zahedi)",
+      "method": "Qualitative replication of the US/China study",
+      "n": "small sample (reported as 30 or 101 depending on the listing)",
+      "countries": [
+        "288",
+        "566"
+      ],
+      "verification": "abstract",
+      "findings": [
+        "Little difference between Ghanaians and Nigerians in threat perception, susceptibility, self-efficacy and actions taken.",
+        "Ghanaian respondents feel less exposed because they trust their strong passwords; Nigerian respondents are much more concerned about threats.",
+        "Collectivism in both countries leads people to rely on their social network for help, but Ghanaians are more reluctant to seek help."
+      ]
+    },
+    {
+      "id": "sambasivan2018",
+      "short": "Sambasivan et al. (2018)",
+      "citation": "Sambasivan, N., et al. (2018). \"Privacy is not for me, it's for those rich women\": Performative Privacy Practices on Mobile Phones by Women in South Asia. Proceedings of SOUPS 2018. USENIX.",
+      "url": "https://www.usenix.org/conference/soups2018/presentation/sambasivan",
+      "topic": "Privacy on shared phones (women)",
+      "method": "Qualitative study",
+      "countries": [
+        "356",
+        "586",
+        "050"
+      ],
+      "verification": "abstract",
+      "findings": [
+        "Phones are frequently borrowed and monitored by family and social contacts.",
+        "Women use five performative practices to keep some privacy: phone and app locks, content deletion, technology avoidance, private modes…",
+        "The authors recommend easier-to-find privacy controls, content hiding, and shared-device privacy that fits local social norms."
+      ]
+    },
+    {
+      "id": "alsabah2018",
+      "short": "AlSabah et al. (2018)",
+      "citation": "AlSabah, M., Oligeri, G., & Riley, R. (2018). Your culture is in your password: An analysis of a demographically-diverse password dataset. Computers & Security, 77, 427–441.",
+      "url": "https://www.cs.cmu.edu/~rdriley/research/pubs/cose2018-password.pdf",
+      "topic": "Passwords by cultural group",
+      "method": "Analysis of a leaked customer database of a Qatar-based bank",
+      "countries": [
+        "634"
+      ],
+      "verification": "abstract",
+      "note": "Groups are nationalities living in Qatar (Arab, Filipino, Indian, Pakistani users), so only Qatar is mapped.",
+      "findings": [
+        "Users from different cultural and linguistic backgrounds build passwords differently and include personal information in different ways.",
+        "A state-of-the-art strength estimator overrates the passwords of non-English-speaking users; training it on contextual data improves it."
+      ]
+    },
+    {
+      "id": "li2014",
+      "short": "Li, Han & Xu (2014)",
+      "citation": "Li, Z., Han, W., & Xu, W. (2014). A Large-Scale Empirical Analysis of Chinese Web Passwords. Proceedings of the 23rd USENIX Security Symposium, 559–574.",
+      "url": "https://www.usenix.org/conference/usenixsecurity14/technical-sessions/presentation/li_zhigong",
+      "topic": "Chinese vs English passwords",
+      "method": "Analysis of 100M+ leaked passwords from Chinese and English websites",
+      "countries": [
+        "156"
+      ],
+      "verification": "abstract",
+      "note": "The comparison group is English-language websites, not one country, so only China is mapped.",
+      "findings": [
+        "Chinese users prefer digits in passwords; English users prefer letters, especially lowercase.",
+        "Resistance to guessing is similar for both groups."
+      ]
+    },
+    {
+      "id": "wang2019",
+      "short": "Wang et al. (2019)",
+      "citation": "Wang, D., et al. (2019). Birthday, Name and Bifacial-security: Understanding Passwords of Chinese Web Users. Proceedings of the 28th USENIX Security Symposium.",
+      "url": "https://www.usenix.org/conference/usenixsecurity19/presentation/wang-ding",
+      "topic": "Chinese vs English passwords",
+      "method": "Large-scale password analysis",
+      "countries": [
+        "156"
+      ],
+      "verification": "abstract",
+      "note": "Reconciles the conflicting claims of Bonneau (2012) and Li et al. (2014).",
+      "findings": [
+        "Chinese passwords are weaker than English ones against online guessing (small guess budgets), but the rest are stronger against offline guessing."
+      ]
+    },
+    {
+      "id": "gopavaram2021",
+      "short": "Gopavaram et al. (2021)",
+      "citation": "Gopavaram, S., et al. (2021). Cross-National Study on Phishing Resilience. Proceedings of the Workshop on Usable Security (USEC 2021). NDSS.",
+      "url": "https://www.ndss-symposium.org/wp-content/uploads/usec2021_23017_paper.pdf",
+      "topic": "Recognizing phishing websites",
+      "method": "Simulated browsing experiment",
+      "n": "250",
+      "countries": [
+        "840",
+        "036",
+        "554",
+        "124",
+        "826"
+      ],
+      "verification": "abstract",
+      "findings": [
+        "Computer expertise improves resilience to phishing; older participants mistake phishing sites for legitimate ones more often.",
+        "Phishing knowledge, familiarity with the site and use of the lock icon help recognize legitimate sites, but do not improve overall resilience.",
+        "The results hold across all five countries (the 'Five Eyes')."
+      ]
+    },
+    {
+      "id": "ebai2025",
+      "short": "Ebai et al. (2025)",
+      "citation": "Ebai, F. E. E., Ako, S. E., et al. (2025). Cultural Influences on Human Cybersecurity Behaviour: A Study of Switzerland and Cameroon. Society 5.0 2025, Communications in Computer and Information Science, vol. 2787, 87–97. Springer.",
+      "doi": "10.1007/978-3-032-15463-7_8",
+      "topic": "Culture and cybersecurity behavior (professionals)",
+      "method": "Episodic interviews and focus groups (security professionals, educators, CSOs, students)",
+      "countries": [
+        "756",
+        "120"
+      ],
+      "verification": "abstract",
+      "note": "Author list differs between repositories; check the DOI.",
+      "findings": [
+        "Power distance, individualism and uncertainty avoidance significantly influence cybersecurity behavior.",
+        "Both national and organizational culture play a role."
+      ]
+    },
+    {
+      "id": "kostka2021",
+      "short": "Kostka et al. (2021)",
+      "citation": "Kostka, G., Steinacker, L., & Meckel, M. (2021). Between security and convenience: Facial recognition technology in the eyes of citizens in China, Germany, the United Kingdom, and the United States. Public Understanding of Science, 30(6).",
+      "doi": "10.1177/09636625211001555",
+      "topic": "Acceptance of facial recognition",
+      "method": "Online survey weighted by age, gender and region (2019)",
+      "n": "6,633",
+      "countries": [
+        "156",
+        "276",
+        "826",
+        "840"
+      ],
+      "verification": "abstract",
+      "note": "Acceptance percentages come from a secondary review (Germany's 38% also confirmed by a Freie Universität Berlin feature).",
+      "findings": [
+        "Acceptance of facial recognition is highest in China (67%), then the US (50%) and the UK (48%), and lowest in Germany (38%).",
+        "People think more about convenience and better security than about state surveillance.",
+        "About 78% of Chinese respondents had already knowingly used facial recognition, vs 45% in Germany."
+      ]
+    },
+    {
+      "id": "abokhodair2016",
+      "short": "Abokhodair & Vieweg (2016)",
+      "citation": "Abokhodair, N., & Vieweg, S. (2016). Privacy & Social Media in the Context of the Arab Gulf. Proceedings of DIS 2016. ACM.",
+      "url": "https://arxiv.org/abs/1604.03626",
+      "topic": "Privacy on social media in the Gulf",
+      "method": "Qualitative study of Saudi and Qatari users",
+      "countries": [
+        "682",
+        "634"
+      ],
+      "verification": "secondary",
+      "findings": [
+        "Users manage their online identity to preserve reputation, respect and modesty, following Islamic teachings.",
+        "Digital privacy is often justified with Quranic citations; privacy and family honor are closely linked (Qatar).",
+        "Mainstream platform design assumptions make it harder to live an Islamic view of privacy."
+      ]
+    },
+    {
+      "id": "haider2026",
+      "short": "Haider et al. (2026)",
+      "citation": "Haider, W., Martin, J. D., Farooq, A., Salminen, J., & Jansen, B. J. (2026). The effect of religiosity and cultural conservatism on digital privacy concerns: A comparative longitudinal study of five Arab countries. International Communication Gazette.",
+      "doi": "10.1177/17480485251374883",
+      "topic": "Religiosity and privacy concern",
+      "method": "In-person and telephone survey, 4 waves (2017–2022)",
+      "n": "18,160",
+      "countries": [
+        "682",
+        "788",
+        "422",
+        "634",
+        "784"
+      ],
+      "verification": "abstract",
+      "findings": [
+        "In Saudi Arabia, Tunisia, Lebanon, Qatar and the UAE, more religious people are more concerned about digital privacy.",
+        "Cultural conservatism does not strengthen that link.",
+        "Respondents who are both religious and progressive report the highest privacy concern."
+      ]
+    },
+    {
+      "id": "wulf2022",
+      "short": "Wulf et al. (2022)",
+      "citation": "Wulf, V., Randall, D., Aal, K., & Rohde, M. (2022). The Personal is the Political: Internet Filtering and Counter Appropriation in the Islamic Republic of Iran. Computer Supported Cooperative Work (CSCW), 31, 373–409.",
+      "doi": "10.1007/s10606-022-09426-7",
+      "topic": "Circumventing state filtering",
+      "method": "Qualitative study of urban Iranians",
+      "countries": [
+        "364"
+      ],
+      "verification": "abstract",
+      "findings": [
+        "Urban Iranians develop 'counter-appropriation' practices to get around increasingly sophisticated state filtering.",
+        "Interviewees report rumors that some VPN services are run by the security services to monitor users."
+      ]
+    },
+    {
+      "id": "iranpoll2025",
+      "short": "Iranian state poll (2025)",
+      "citation": "State-commissioned poll on internet use in Iran, reported by Iran International (October 2025). Grey literature, not peer-reviewed.",
+      "url": "https://www.iranintl.com/en/202510290150",
+      "topic": "VPN and circumvention tool use",
+      "method": "Poll (grey literature)",
+      "countries": [
+        "364"
+      ],
+      "verification": "grey",
+      "note": "Not peer-reviewed; VPN use is plausibly under-reported in a state poll.",
+      "findings": [
+        "About 61% of users report using free VPNs and circumvention tools.",
+        "10% keep a VPN on almost always, 53% switch it on for specific tasks, 14% say they don't use one.",
+        "Officials warn that free tools raise privacy risks."
+      ]
+    },
+    {
+      "id": "riahi2025",
+      "short": "Riahi & Islam (2025)",
+      "citation": "Riahi, E., & Islam, M. S. (2025). Employees' information security awareness (ISA) in public organisations: insights from cross-cultural studies in Sweden, France, and Tunisia. Behaviour & Information Technology, 44(1), 79–101.",
+      "doi": "10.1080/0144929X.2024.2311734",
+      "topic": "Security awareness in public organizations",
+      "method": "Semi-structured interviews, Hofstede + HAIS model",
+      "countries": [
+        "752",
+        "250",
+        "788"
+      ],
+      "verification": "abstract",
+      "findings": [
+        "Sweden: involving employees in designing policies is key to raising awareness.",
+        "France: learning from past incidents and respecting hierarchy matter most.",
+        "Tunisia: awareness initiatives work best when they build on social and relational ties."
+      ]
+    },
+    {
+      "id": "herbert2025",
+      "short": "Herbert et al. (2025)",
+      "citation": "Herbert, F., Munyendo, C. W., Hielscher, J., Becker, S., & Zou, Y. (2025). Digital Security Perceptions and Practices Around the World: A WEIRD versus Non-WEIRD Comparison. USENIX Security 2025.",
+      "url": "https://www.usenix.org/conference/usenixsecurity25/presentation/herbert",
+      "topic": "Security perceptions and practices, WEIRD vs non-WEIRD",
+      "method": "Survey in 12 countries (7 WEIRD, 5 non-WEIRD); open dataset",
+      "n": "12,351",
+      "countries": [
+        "156",
+        "276",
+        "826",
+        "356",
+        "376",
+        "380",
+        "484",
+        "616",
+        "682",
+        "752",
+        "840",
+        "710"
+      ],
+      "verification": "abstract",
+      "note": "Same N and 12-country design as Herbert et al. (2023); country list and WEIRD grouping assumed identical, to be confirmed in the paper.",
+      "findings": [
+        "Non-WEIRD participants rely more on friends and family for security advice, but also see them as more likely attackers.",
+        "Non-WEIRD participants want to protect more kinds of data, see more groups as attackers and consult more sources.",
+        "Everywhere, people favor built-in, low-effort protections (automatic updates, antivirus); complex privacy tools stay rare."
+      ]
+    },
+    {
+      "id": "redmiles2019",
+      "short": "Redmiles (2019)",
+      "citation": "Redmiles, E. M. (2019). \"Should I Worry?\" A Cross-Cultural Examination of Account Security Incident Response. IEEE Symposium on Security and Privacy 2019.",
+      "url": "https://arxiv.org/abs/1808.08177",
+      "topic": "Reacting to suspicious logins",
+      "method": "67 interviews with Facebook users after a real suspicious-login alert",
+      "n": "67 interviews",
+      "countries": [
+        "076",
+        "276",
+        "356",
+        "840",
+        "704"
+      ],
+      "verification": "secondary",
+      "findings": [
+        "Most people with a real incident (21 of 27) took no action; acting depended on their mental model of the threat.",
+        "Participants in non-Western countries sought help from people they knew rather than help pages or web searches.",
+        "In Vietnam, participants often assumed the intrusion aimed to collect data for the government."
+      ]
+    },
+    {
+      "id": "utz2021",
+      "short": "Utz et al. (2021)",
+      "citation": "Utz, C., et al. (2021). Apps Against the Spread: Privacy Implications and User Acceptance of COVID-19-Related Smartphone Apps on Three Continents. CHI 2021. ACM.",
+      "url": "https://arxiv.org/abs/2010.14245",
+      "topic": "Acceptance of COVID-19 apps",
+      "method": "Online vignette study (contextual integrity)",
+      "n": "≈ 3,000 (about 1,000 per country)",
+      "countries": [
+        "276",
+        "840",
+        "156"
+      ],
+      "verification": "abstract",
+      "findings": [
+        "Acceptance of COVID-19 apps is highest in China and lowest in the US.",
+        "Chinese respondents favor personalized data collection; Germans and Americans prefer anonymity.",
+        "Privacy is the most cited reason not to use the apps (292 of 1,000 Germans, 337 of 1,000 Americans, 179 of 1,000 Chinese)."
+      ]
+    },
+    {
+      "id": "prince2022",
+      "short": "Prince & Wallsten (2022)",
+      "citation": "Prince, J. T., & Wallsten, S. (2022). How much is privacy worth around the world and across platforms? Journal of Economics & Management Strategy, 31(4), 841–861.",
+      "doi": "10.1111/jems.12481",
+      "topic": "How much people value privacy",
+      "method": "Discrete choice surveys",
+      "countries": [
+        "840",
+        "484",
+        "076",
+        "170",
+        "032",
+        "276"
+      ],
+      "verification": "abstract",
+      "findings": [
+        "Germans value privacy more than people in the US and Latin America.",
+        "In Argentina, Colombia and Mexico, respondents would even pay to receive ads.",
+        "Everywhere, financial and biometric data are valued most; women value privacy more than men."
+      ]
+    },
+    {
+      "id": "sowon2024",
+      "short": "Sowon et al. (2024)",
+      "citation": "Sowon, K., et al. (2024). The Role of User-Agent Interactions on Mobile Money Practices in Kenya and Tanzania. IEEE Symposium on Security and Privacy 2024.",
+      "url": "https://arxiv.org/abs/2309.00226",
+      "topic": "Mobile money security in practice",
+      "method": "72 structured interviews (36 per country)",
+      "n": "72 interviews",
+      "countries": [
+        "404",
+        "834"
+      ],
+      "verification": "secondary",
+      "findings": [
+        "Users and agents invent workarounds: advances from agents, trust in the agent relationship instead of ID checks, altered transactions for convenience.",
+        "Users say they value rules such as never sharing their PIN, but their actual behavior often diverges.",
+        "Many feel safe as long as the PIN is not disclosed and treat other personal data as less sensitive."
+      ]
+    },
+    {
+      "id": "hasegawa2021",
+      "short": "Hasegawa et al. (2021)",
+      "citation": "Hasegawa, A. A., et al. (2021). Why They Ignore English Emails: The Challenges of Non-Native Speakers in Identifying Phishing Emails. SOUPS 2021. USENIX.",
+      "url": "https://www.usenix.org/conference/soups2021/presentation/hasegawa",
+      "topic": "Language and phishing",
+      "method": "User study with non-native English speakers in Japan",
+      "countries": [
+        "392"
+      ],
+      "verification": "secondary",
+      "findings": [
+        "Participants, especially those not confident in English, tend to ignore English emails altogether, which protects them from some phishing but also makes them miss legitimate messages."
+      ]
+    },
+    {
+      "id": "trepte2017",
+      "short": "Trepte et al. (2017)",
+      "citation": "Trepte, S., Reinecke, L., Ellison, N. B., Quiring, O., Yao, M. Z., & Ziegele, M. (2017). A Cross-Cultural Perspective on the Privacy Calculus. Social Media + Society, 3(1).",
+      "doi": "10.1177/2056305116688035",
+      "topic": "Privacy calculus on social media",
+      "method": "Online survey in 5 countries",
+      "n": "1,550",
+      "countries": [
+        "276",
+        "528",
+        "826",
+        "840",
+        "156"
+      ],
+      "verification": "abstract",
+      "note": "Per-country sample: Germany 740, Netherlands 89, UK 67, US 489, China 165. Author list to double-check against the DOI.",
+      "findings": [
+        "The privacy calculus (weighing risks against social rewards before sharing) replicates in all five countries.",
+        "In more individualistic countries, privacy risks weigh more in the decision to disclose."
+      ]
+    },
+    {
+      "id": "krasnova2010",
+      "short": "Krasnova & Veltri (2010)",
+      "citation": "Krasnova, H., & Veltri, N. F. (2010). Privacy Calculus on Social Networking Sites: Explorative Evidence from Germany and USA. HICSS 2010. IEEE.",
+      "doi": "10.1109/HICSS.2010.307",
+      "topic": "Privacy calculus on Facebook",
+      "method": "Survey of Facebook users",
+      "countries": [
+        "276",
+        "840"
+      ],
+      "verification": "abstract",
+      "findings": [
+        "German users expect more damage from privacy violations and think they are more likely.",
+        "US users report more privacy concern, but also more benefits, more trust in the provider and the law, and more control, and they disclose more."
+      ]
+    },
+    {
+      "id": "cho2009",
+      "short": "Cho et al. (2009)",
+      "citation": "Cho, H., Rivera-Sánchez, M., & Lim, S. S. (2009). A multinational study on online privacy: global concerns and local responses. New Media & Society, 11(3), 395–416.",
+      "doi": "10.1177/1461444808101618",
+      "topic": "Online privacy concern and protection",
+      "method": "Survey in 5 cities: Bangalore, Seoul, Singapore, Sydney, New York",
+      "n": "1,261",
+      "countries": [
+        "356",
+        "410",
+        "702",
+        "036",
+        "840"
+      ],
+      "verification": "abstract",
+      "note": "Per-city levels not extracted yet.",
+      "findings": [
+        "Both individual factors (demographics, internet experience) and national culture shape privacy concern and protective behavior.",
+        "Online privacy concern is global, but how people respond to it is local."
+      ]
+    },
+    {
+      "id": "flores2014",
+      "short": "Rocha Flores et al. (2014)",
+      "citation": "Rocha Flores, W., Antonsen, E., & Ekstedt, M. (2014). Information security knowledge sharing in organizations: Investigating the effect of behavioral information security governance and national culture. Computers & Security, 43, 90–110.",
+      "url": "https://dblp.org/rec/journals/compsec/FloresAE14",
+      "topic": "Security knowledge sharing at work",
+      "method": "Mixed methods: interviews, then survey of organizations",
+      "countries": [
+        "752",
+        "840"
+      ],
+      "verification": "abstract",
+      "findings": [
+        "Coordinated processes are what make security knowledge sharing take hold in an organization.",
+        "National culture changed four of the six tested relationships.",
+        "US organizations rely on formal arrangements and structures to share security knowledge."
+      ]
+    },
+    {
+      "id": "flores2015",
+      "short": "Rocha Flores et al. (2015)",
+      "citation": "Rocha Flores, W., Holm, H., Nohlberg, M., & Ekstedt, M. (2015). Investigating personal determinants of phishing and the effect of national culture. Information & Computer Security, 23(2), 178–199.",
+      "doi": "10.1108/ICS-05-2014-0029",
+      "topic": "Phishing resilience at work",
+      "method": "Survey, then unannounced phishing exercise, 9 organizations",
+      "n": "2,099",
+      "countries": [
+        "752",
+        "840",
+        "356"
+      ],
+      "verification": "abstract",
+      "note": "Size of the culture effect still to be read in the full text.",
+      "findings": [
+        "Intention to resist social engineering, security awareness, formal training and computer experience all go with better phishing resilience, though weakly.",
+        "National culture was tested as a moderator; the authors warn that differences may also come from firm characteristics within a country."
+      ]
+    },
+    {
+      "id": "kumaraguru2005",
+      "short": "Kumaraguru & Cranor (2005)",
+      "citation": "Kumaraguru, P., & Cranor, L. F. (2005). Privacy in India: Attitudes and Awareness. Privacy Enhancing Technologies (PET 2005), LNCS 3856. Springer.",
+      "url": "https://lorrie.cranor.org/pubs/PET_2005.html",
+      "topic": "Privacy attitudes and awareness",
+      "method": "Written survey and interviews with educated, high-tech workers",
+      "countries": [
+        "356"
+      ],
+      "verification": "abstract",
+      "findings": [
+        "Overall lack of awareness of privacy issues, and less concern than in similar US studies.",
+        "A 2012 follow-up with 10,427 participants found awareness had increased."
+      ]
+    },
+    {
+      "id": "ion2011",
+      "short": "Ion et al. (2011)",
+      "citation": "Ion, I., Sachdeva, N., Kumaraguru, P., & Čapkun, S. (2011). Home is Safer than the Cloud! Privacy Concerns for Consumer Cloud Storage. SOUPS 2011. ACM.",
+      "url": "https://cups.cs.cmu.edu/soups/2011/proceedings/a13_Sachdeva.pdf",
+      "topic": "Privacy and cloud storage",
+      "method": "Interviews and survey",
+      "countries": [
+        "756",
+        "356"
+      ],
+      "verification": "abstract",
+      "findings": [
+        "Users in both countries see local storage as safer: nothing on the internet is safe.",
+        "Users assume the cloud gives more privacy and ownership guarantees than its terms actually do.",
+        "Swiss users store less sensitive data in the cloud than Indian users and are more aware of the missing guarantees."
+      ]
+    },
+    {
+      "id": "dev2020",
+      "short": "Dev et al. (2020)",
+      "citation": "Dev, J., Moriano, P., & Camp, L. J. (2020). Lessons Learnt from Comparing WhatsApp Privacy Concerns Across Saudi and Indian Populations. SOUPS 2020, 81–97. USENIX.",
+      "url": "https://www.usenix.org/conference/soups2020/presentation/dev",
+      "topic": "Privacy concerns on WhatsApp",
+      "method": "Online survey",
+      "n": "674",
+      "countries": [
+        "682",
+        "356"
+      ],
+      "verification": "abstract",
+      "findings": [
+        "Saudi users are significantly more concerned about being contacted by strangers.",
+        "Indian users are more concerned about contact from professional colleagues, especially Indian women.",
+        "In both countries, concerns match reported privacy behaviors, such as blocking.",
+        "Demographics shape privacy preferences in both countries, but in different ways."
+      ]
+    },
+    {
+      "id": "kozyreva2021",
+      "short": "Kozyreva et al. (2021)",
+      "citation": "Kozyreva, A., Lorenz-Spreen, P., Hertwig, R., Lewandowsky, S., & Herzog, S. M. (2021). Public attitudes towards algorithmic personalization and use of personal data online: evidence from Germany, Great Britain, and the United States. Humanities and Social Sciences Communications, 8, 117.",
+      "doi": "10.1057/s41599-021-00787-w",
+      "topic": "Personalization and personal data",
+      "method": "Representative online surveys",
+      "n": "3,216",
+      "countries": [
+        "276",
+        "826",
+        "840"
+      ],
+      "verification": "abstract",
+      "note": "Per-country samples: Germany 1,065, Great Britain 1,092, US 1,059.",
+      "findings": [
+        "People object to the collection of sensitive personal data and to personalized political campaigning.",
+        "In Germany and Great Britain, people also object to personalized news sources.",
+        "64% to 75% of respondents accept personalized services more than the data collection behind them.",
+        "These attitudes are similar across the political spectrum."
+      ]
+    },
+    {
+      "id": "lowry2011",
+      "short": "Lowry et al. (2011)",
+      "citation": "Lowry, P. B., Cao, J., & Everard, A. (2011). Privacy Concerns Versus Desire for Interpersonal Awareness in Driving the Use of Self-Disclosure Technologies: The Case of Instant Messaging in Two Cultures. Journal of Management Information Systems, 27(4), 163–200.",
+      "doi": "10.2753/MIS0742-1222270406",
+      "topic": "Privacy concern and instant messaging",
+      "method": "Survey of instant messaging users",
+      "countries": [
+        "156",
+        "840"
+      ],
+      "verification": "abstract",
+      "note": "Direction of the country differences still to be read in the full text.",
+      "findings": [
+        "Cultural dimensions predict both privacy concern and the wish to stay aware of others online.",
+        "Those two factors in turn predict attitude, intention and actual use of instant messaging.",
+        "The same model holds in China and the United States."
+      ]
+    },
+    {
+      "id": "posey2010",
+      "short": "Posey et al. (2010)",
+      "citation": "Posey, C., Lowry, P. B., Roberts, T. L., & Ellis, T. S. (2010). Proposing the online community self-disclosure model: the case of working professionals in France and the U.K. who use online communities. European Journal of Information Systems, 19(2), 181–195.",
+      "doi": "10.1057/ejis.2010.15",
+      "topic": "Self-disclosure in online communities",
+      "method": "Survey of working professionals",
+      "countries": [
+        "250",
+        "826"
+      ],
+      "verification": "secondary",
+      "findings": [
+        "Social influence, reciprocity and trust in the community increase self-disclosure; risk beliefs reduce it.",
+        "A collectivist tendency increases self-disclosure.",
+        "French participants scored higher on horizontal individualism than British participants."
+      ]
+    },
+    {
+      "id": "ahmed2017",
+      "short": "Ahmed et al. (2017)",
+      "citation": "Ahmed, S. I., Hoque, M. R., Guha, S., Rifat, M. R., & Dell, N. (2017). Privacy, Security, and Surveillance in the Global South: A Study of Biometric Mobile SIM Registration in Bangladesh. Proceedings of CHI 2017, 906–918. ACM.",
+      "doi": "10.1145/3025453.3025961",
+      "topic": "Biometric SIM registration and surveillance",
+      "method": "Three-month ethnography and online survey",
+      "n": "606 (survey)",
+      "countries": [
+        "050"
+      ],
+      "verification": "abstract",
+      "findings": [
+        "Mandatory fingerprint registration for every SIM card raised privacy and safety concerns about identity, ownership and trust.",
+        "How people understand ownership and identity shapes a situated, local idea of privacy in Bangladesh.",
+        "Infrastructural, social, cultural and political factors all shape how biometric surveillance is received."
+      ]
+    },
+    {
+      "id": "bombik2022",
+      "short": "Bombik et al. (2022)",
+      "citation": "Bombik, P., Wenzel, T., Grossklags, J., & Patil, S. (2022). A Multi-Region Investigation of the Perceptions and Use of Smart Home Devices. Proceedings on Privacy Enhancing Technologies, 2022(3), 6–32.",
+      "doi": "10.56553/popets-2022-0060",
+      "topic": "Smart home devices and privacy",
+      "method": "Online questionnaire in 3 regions",
+      "n": "431",
+      "countries": [
+        "840",
+        "826",
+        "276",
+        "040",
+        "756"
+      ],
+      "verification": "abstract",
+      "note": "Germany, Austria and Switzerland are analysed together as one German-speaking region.",
+      "findings": [
+        "People who feel protected by regulation perceive less privacy risk from smart home devices.",
+        "Feeling protected by regulation also goes with more adoption and more use of these devices."
+      ]
+    },
+    {
+      "id": "despres2024",
+      "short": "Despres et al. (2024)",
+      "citation": "Despres, T., et al. (2024). \"My Best Friend's Husband Sees and Knows Everything\": A Cross-Contextual and Cross-Country Approach to Understanding Smart Home Privacy. Proceedings on Privacy Enhancing Technologies, 2024(4), 413–449.",
+      "doi": "10.56553/popets-2024-0124",
+      "topic": "Smart home privacy, owners and bystanders",
+      "method": "Online survey in English and Spanish",
+      "n": "1,459",
+      "countries": [
+        "276",
+        "484",
+        "826",
+        "840"
+      ],
+      "verification": "secondary",
+      "note": "Country-level results still to be read in the full text.",
+      "findings": [
+        "Participants in Mexico were more comfortable with smart home devices, but also more likely to take privacy precautions around them.",
+        "People are more concerned about devices in their own home, but more worried about unknown cameras in other people's homes.",
+        "Women and non-binary participants have less control over device settings than men, even when they use the devices most."
+      ]
+    },
+    {
+      "id": "munyendo2022",
+      "short": "Munyendo et al. (2022)",
+      "citation": "Munyendo, C. W., Acar, Y., & Aviv, A. J. (2022). \"Desperate Times Call for Desperate Measures\": User Concerns with Mobile Loan Apps in Kenya. Venue to confirm.",
+      "url": "https://par.nsf.gov/servlets/purl/10343098",
+      "topic": "Privacy of mobile loan apps",
+      "method": "Semi-structured interviews and app permission analysis",
+      "n": "20",
+      "countries": [
+        "404"
+      ],
+      "verification": "abstract",
+      "findings": [
+        "Most loan app users in Kenya have privacy concerns.",
+        "Their main worry is the apps' access to their contacts: some apps call borrowers' contacts."
+      ]
+    },
+    {
+      "id": "cetic2021",
+      "short": "Cetic.br (2021)",
+      "citation": "Regional Center for Studies on the Development of the Information Society (Cetic.br) (2022). Privacy and Personal Data Protection 2021: Perspectives of individuals, enterprises and public organizations in Brazil. CGI.br.",
+      "url": "https://cetic.br/media/docs/publicacoes/2/20220817111358/executive _summary_privacy_personal_data_protection_2021.pdf",
+      "topic": "Personal data practices of internet users",
+      "method": "National household survey, internet users aged 16+",
+      "countries": [
+        "076"
+      ],
+      "verification": "grey",
+      "note": "Not peer-reviewed. Used because peer-reviewed Brazil-specific data is scarce.",
+      "findings": [
+        "Most internet users define privacy as security against theft and leaks online.",
+        "70% check whether a website or app is secure; 42% have asked for their personal data to be deleted."
+      ]
+    },
+    {
+      "id": "javed2022",
+      "short": "Javed, Mustafa et al. (2022)",
+      "citation": "Javed, M., Mustafa, M., et al. (2022). \"Ask this from the person who has private stuff\": Privacy Perceptions, Behaviours and Beliefs Beyond W.E.I.R.D. CHI 2022. ACM.",
+      "url": "https://web.lums.edu.pk/~mobin/publications/2022/privacy-CHI22.pdf",
+      "topic": "Privacy among low-literacy, low-income users",
+      "method": "Semi-structured interviews (23 women, 17 men)",
+      "n": "40",
+      "countries": [
+        "586"
+      ],
+      "verification": "abstract",
+      "note": "Full author list and order to confirm in the ACM Digital Library.",
+      "findings": [
+        "Cultural, religious and family structures shape how people understand, manage and control their privacy.",
+        "Men and women differ strongly in how they understand privacy, how they protect it, and their access to privacy knowledge.",
+        "Religious beliefs shape how men and women manage privacy."
+      ]
+    },
+    {
+      "id": "kruger2011",
+      "short": "Kruger et al. (2011)",
+      "citation": "Kruger, H. A., Flowerday, S., Drevin, L., & Steyn, T. (2011). An assessment of the role of cultural factors in information security awareness. Information Security South Africa (ISSA 2011). IEEE.",
+      "doi": "10.1109/ISSA.2011.6027505",
+      "topic": "Security awareness and culture",
+      "method": "Security vocabulary test with students at two regional universities",
+      "countries": [
+        "710"
+      ],
+      "verification": "abstract",
+      "note": "Title and author order to double-check against the DOI.",
+      "findings": [
+        "Mother tongue and the area where people grew up affect their security awareness, both knowledge and behavior.",
+        "The authors recommend taking these cultural factors into account when designing awareness programs."
+      ]
+    },
+    {
+      "id": "cigi2019",
+      "short": "CIGI-Ipsos (2019)",
+      "citation": "Centre for International Governance Innovation & Ipsos (2019). CIGI-Ipsos Global Survey on Internet Security and Trust. With the Internet Society and UNCTAD.",
+      "url": "https://www.ipsos.com/en/2019-cigi-ipsos-global-survey-internet-security-and-trust",
+      "topic": "Online privacy and trust",
+      "method": "Online panel; face-to-face in Kenya, Nigeria, Pakistan and Tunisia",
+      "n": "25,229",
+      "countries": [
+        "036",
+        "076",
+        "124",
+        "156",
+        "818",
+        "250",
+        "276",
+        "356",
+        "392",
+        "404",
+        "566",
+        "840",
+        "586",
+        "788",
+        "826",
+        "344",
+        "360",
+        "380",
+        "484",
+        "616",
+        "643",
+        "710",
+        "410",
+        "752",
+        "792"
+      ],
+      "verification": "grey",
+      "note": "Not peer-reviewed. 25 economies; 23 named in Ipsos material, Sweden and Turkey from other Ipsos results. Per-country results not extracted.",
+      "findings": [
+        "78% worry about their online privacy, and 53% are more worried than a year before.",
+        "49% say distrust of the internet made them share less personal information.",
+        "Only 48% think their government does enough to protect their data, and 44% know their country's data protection rules."
+      ]
+    },
+    {
+      "id": "eb499",
+      "short": "Special Eurobarometer 499 (2020)",
+      "citation": "European Commission (2020). Special Eurobarometer 499: Europeans' attitudes towards cyber security. Kantar Public for DG Migration and Home Affairs.",
+      "url": "https://eucrim.eu/news/eurobarometer-europeans-attitudes-towards-cyber-security",
+      "topic": "Cybercrime awareness, experience and concern",
+      "method": "Face-to-face survey in all 28 EU member states, October 2019",
+      "countries": [
+        "040",
+        "056",
+        "100",
+        "191",
+        "196",
+        "203",
+        "208",
+        "233",
+        "246",
+        "250",
+        "276",
+        "300",
+        "348",
+        "372",
+        "380",
+        "428",
+        "440",
+        "442",
+        "470",
+        "528",
+        "616",
+        "620",
+        "642",
+        "703",
+        "705",
+        "724",
+        "752",
+        "826"
+      ],
+      "verification": "grey",
+      "note": "Official EU survey, not peer-reviewed. Figures from a summary of the report; per-country tables not extracted yet.",
+      "findings": [
+        "52% feel they cannot protect themselves enough against cybercrime.",
+        "52% feel fairly or very well informed about cybercrime.",
+        "77% do not know how to report a cybercrime, and 70% of victims did not report it.",
+        "Over half worry about online banking fraud, malware and identity theft."
+      ]
+    },
+    {
+      "id": "riek2016",
+      "short": "Riek et al. (2016)",
+      "citation": "Riek, M., Böhme, R., Ciere, M., Hernandez Ganan, C., & van Eeten, M. (2016). Estimating the costs of consumer-facing cybercrime: A tailored instrument and representative data for six EU countries. Working paper, TU Delft / University of Innsbruck.",
+      "url": "https://repository.tudelft.nl/record/uuid:72a74f3b-94eb-41ca-992b-8d29977ab4d1",
+      "topic": "Cost of cybercrime for consumers",
+      "method": "Representative survey, 7 types of cybercrime",
+      "countries": [
+        "276",
+        "233",
+        "380",
+        "528",
+        "616",
+        "826"
+      ],
+      "verification": "secondary",
+      "note": "Working paper. Country list taken from the related eCrime project with the same six countries; to confirm in the full text.",
+      "findings": [
+        "Cybercrime costs victims more time than money.",
+        "What people spend on protection outweighs what victims lose.",
+        "Scams cause the largest losses of the seven types of cybercrime."
+      ]
+    }
+  ],
+  "framework": [
+    {
+      "id": "meyer2014",
+      "citation": "Meyer, E. (2014). The Culture Map: Breaking Through the Invisible Boundaries of Global Business. PublicAffairs.",
+      "role": "Visual inspiration: placing countries on scales between two poles.",
+      "short": "Meyer (2014)"
+    },
+    {
+      "id": "hofstede2010",
+      "citation": "Hofstede, G., Hofstede, G. J., & Minkov, M. (2010). Cultures and Organizations: Software of the Mind (3rd ed.). McGraw-Hill.",
+      "url": "https://geerthofstede.com/research-and-vsm/dimension-data-matrix/",
+      "role": "National dimensions (power distance, individualism, uncertainty avoidance…). Scores not integrated yet: to be imported from the official file.",
+      "short": "Hofstede et al. (2010)"
+    },
+    {
+      "id": "egelman2015",
+      "citation": "Egelman, S., & Peer, E. (2015). Scaling the Security Wall: Developing a Security Behavior Intentions Scale (SeBIS). Proceedings of CHI 2015. ACM.",
+      "role": "The security behavior scale used by Sawaya et al.",
+      "short": "Egelman & Peer (2015)"
+    },
+    {
+      "id": "zhang2018",
+      "citation": "Zhang, X., & Yang, H. (2018). Impact of Cross-Culture on Behavioral Information Security. Journal of Integrated Design and Process Science.",
+      "url": "https://journals.sagepub.com/doi/10.3233/jid-2018-0003",
+      "role": "At the individual level: collectivism, high uncertainty avoidance and restraint are associated with more secure behavior.",
+      "short": "Zhang & Yang (2018)"
+    },
+    {
+      "id": "debruin2024",
+      "citation": "de Bruin, M., & Mersinas, K. (2024). Individual and Contextual Variables of Cyber Security Behaviour: An empirical analysis of national culture, industry, organisation, and individual variables of (in)secure human behaviour. arXiv:2405.16215.",
+      "url": "https://arxiv.org/abs/2405.16215",
+      "role": "Tests both Hofstede's and Meyer's dimensions. National culture is one of the antecedents of secure behavior. Countries and coefficients to be checked.",
+      "short": "de Bruin & Mersinas (2024)"
+    },
+    {
+      "id": "menard2018",
+      "citation": "Menard, P., Warkentin, M., & Lowry, P. B. (2018). The impact of collectivism and psychological ownership on protection motivation: A cross-cultural examination. Computers & Security, 75, 147–166.",
+      "url": "https://doi.org/10.1016/j.cose.2018.01.020",
+      "role": "Cross-cultural study of collectivism and protection motivation. Countries compared still to be checked.",
+      "short": "Menard et al. (2018)"
+    },
+    {
+      "id": "onumo2017",
+      "citation": "Onumo, A., Cullen, A., & Ullah-Awan, I. (2017). An Empirical Study of Cultural Dimensions and Cybersecurity Development. FiCloud 2017. IEEE.",
+      "url": "https://core.ac.uk/download/153515226.pdf",
+      "role": "Country level: significant correlation between Hofstede's dimensions and the ITU Global Cybersecurity Index (2015).",
+      "short": "Onumo et al. (2017)"
+    },
+    {
+      "id": "bonneau2012",
+      "citation": "Bonneau, J. (2012). The Science of Guessing: Analyzing an Anonymized Corpus of 70 Million Passwords. IEEE Symposium on Security and Privacy.",
+      "url": "https://doi.org/10.1109/SP.2012.49",
+      "role": "By language group (not country): surprisingly little variation; every group picks a comparably weak distribution. Press coverage reports German and Korean speakers strongest, Indonesian weakest.",
+      "short": "Bonneau (2012)"
+    },
+    {
+      "id": "junger",
+      "citation": "Junger, M., et al. Cross-cultural phishing experiment (12 countries, 2,143 students). Venue and year to be confirmed.",
+      "role": "Reported null result: self-control, risk-taking, exposure and email recognition predict phishing victimization; cultural orientations and country of origin have minimal effects. Source: secondary (blog), to be verified.",
+      "short": "Junger et al. (unconfirmed)"
+    },
+    {
+      "id": "adams1999",
+      "citation": "Adams, A., & Sasse, M. A. (1999). Users Are Not the Enemy. Communications of the ACM, 42(12), 40–46.",
+      "url": "https://doi.org/10.1145/322796.322806",
+      "role": "Seminal: security mechanisms that ignore users' needs push them into workarounds; design for everyday realities.",
+      "short": "Adams & Sasse (1999)"
+    },
+    {
+      "id": "herley2009",
+      "citation": "Herley, C. (2009). So Long, and No Thanks for the Externalities: The Rational Rejection of Security Advice by Users. New Security Paradigms Workshop (NSPW).",
+      "role": "Rejecting security advice is often rational: the effort can cost more than the losses it prevents.",
+      "short": "Herley (2009)"
+    },
+    {
+      "id": "ion2015",
+      "citation": "Ion, I., Reeder, R., & Consolvo, S. (2015). \"...No one Can Hack My Mind\": Comparing Expert and Non-Expert Security Practices. SOUPS 2015. USENIX.",
+      "url": "https://www.usenix.org/conference/soups2015/proceedings/presentation/ion",
+      "role": "231 experts vs 294 non-experts. Experts: updates, two-factor authentication, password managers. Non-experts: antivirus, known websites, frequent password changes.",
+      "short": "Ion et al. (2015)"
+    },
+    {
+      "id": "busse2019",
+      "citation": "Busse, K., Schäfer, J., & Smith, M. (2019). Replication: No One Can Hack My Mind. Revisiting a Study on Expert and Non-Expert Security Practices and Advice. SOUPS 2019. USENIX.",
+      "url": "https://www.usenix.org/conference/soups2019/presentation/busse",
+      "role": "Replication: only minor changes; the gap between experts and non-experts persists.",
+      "short": "Busse et al. (2019)"
+    },
+    {
+      "id": "redmiles2020",
+      "citation": "Redmiles, E. M., et al. (2020). A Comprehensive Quality Evaluation of Security and Privacy Advice on the Web. USENIX Security 2020.",
+      "url": "https://www.usenix.org/conference/usenixsecurity20/presentation/redmiles",
+      "role": "374 recommended behaviors rated by 41 experts and 1,586 users: experts judge 89% effective, so the real problem is prioritizing advice.",
+      "short": "Redmiles et al. (2020)"
+    },
+    {
+      "id": "uchendu2021",
+      "citation": "Uchendu, B., Nurse, J. R. C., Bada, M., & Furnell, S. (2021). Developing a cyber security culture: Current practices and future needs. Computers & Security, 109, 102387.",
+      "url": "https://arxiv.org/abs/2106.14701",
+      "role": "Systematic review of 58 articles (2010–2020): leadership, policy and awareness dominate; national culture is still under-researched.",
+      "short": "Uchendu et al. (2021)"
+    },
+    {
+      "id": "daveiga2020",
+      "citation": "Da Veiga, A., Astakhova, L. V., Botha, A., & Herselman, M. (2020). Defining organisational information security culture—Perspectives from academia and industry. Computers & Security, 92, 101713.",
+      "url": "https://doi.org/10.1016/j.cose.2020.101713",
+      "role": "Scoping review plus 512 industry respondents: academic definitions of security culture are much wider than industry's.",
+      "short": "Da Veiga et al. (2020)"
+    },
+    {
+      "id": "enisa2019",
+      "citation": "ENISA (2019). Cybersecurity Culture Guidelines: Behavioural Aspects of Cybersecurity. European Union Agency for Cybersecurity.",
+      "url": "https://www.enisa.europa.eu/publications/cybersecurity-culture-guidelines-behavioural-aspects-of-cybersecurity",
+      "role": "Expert report: four evidence reviews and an awareness → analysis → intervention model, with recommendations for policy makers, CISOs and developers.",
+      "short": "ENISA (2019)"
+    },
+    {
+      "id": "bellman2004",
+      "citation": "Bellman, S., Johnson, E. J., Kobrin, S. J., & Lohse, G. L. (2004). International Differences in Information Privacy Concerns: A Global Survey of Consumers. The Information Society, 20(5), 313–324.",
+      "url": "https://business.columbia.edu/faculty/research/international-differences-information-privacy-concerns-global-survey-consumers",
+      "role": "38 countries: cultural values matter, but their effect is mediated by regulation; privacy concern drops as internet experience grows.",
+      "short": "Bellman et al. (2004)"
+    },
+    {
+      "id": "mcsweeney2002",
+      "citation": "McSweeney, B. (2002). Hofstede's model of national cultural differences and their consequences: A triumph of faith – a failure of analysis. Human Relations, 55(1), 89–118.",
+      "role": "Influential critique: national culture as measured by Hofstede is not a plausible systematic cause of individual behavior.",
+      "short": "McSweeney (2002)"
+    },
+    {
+      "id": "africa2026",
+      "citation": "Socio-cultural influences on cybersecurity policy in Africa (2026). Frontiers in Political Science. Authors to confirm.",
+      "url": "https://www.frontiersin.org/journals/political-science/articles/10.3389/fpos.2026.1815253",
+      "role": "Systematic review of 27 studies: risk perception in Africa is shaped jointly by inequality, cultural norms, institutional trust and education.",
+      "short": "Africa review (2026)"
+    },
+    {
+      "id": "hasegawa2024",
+      "short": "Hasegawa et al. (2024)",
+      "citation": "Hasegawa, A. A., et al. (2024). How WEIRD is Usable Privacy and Security Research? USENIX Security 2024.",
+      "url": "https://www.usenix.org/conference/usenixsecurity24/presentation/hasegawa",
+      "role": "715 user-study papers reviewed: usable security research is even more skewed toward Western, rich countries than HCI in general, partly because of language and recruitment barriers."
+    },
+    {
+      "id": "rho2018",
+      "short": "Rho et al. (2018)",
+      "citation": "Rho, E. H. R., Kobsa, A., & Nguyen, C. (2018). Differences in Online Privacy & Security Attitudes based on Economic Living Standards: A Global Study of 24 Countries. ECIS 2018.",
+      "url": "https://aisel.aisnet.org/ecis2018_rp/95",
+      "role": "24,143 people in 24 countries: people in richer countries are more concerned about their data being monitored or sold."
+    },
+    {
+      "id": "li2017",
+      "short": "Li et al. (2017)",
+      "citation": "Li, Y., Kobsa, A., Knijnenburg, B. P., & Nguyen, M-H. C. (2017). Cross-Cultural Privacy Prediction. Proceedings on Privacy Enhancing Technologies, 2017(2), 113–132.",
+      "url": "https://petsymposium.org/popets/2017/popets-2017-0019.php",
+      "role": "Eight countries: country of residence, native language and Hofstede dimensions all improve the prediction of people's data-sharing decisions."
+    },
+    {
+      "id": "gonzalez2022",
+      "short": "González-Pizarro et al. (2022)",
+      "citation": "González-Pizarro, F., Figueroa, A., López, C., & Aragon, C. (2022). Regional Differences in Information Privacy Concerns After the Facebook-Cambridge Analytica Data Scandal. Computer Supported Cooperative Work (CSCW).",
+      "url": "https://arxiv.org/abs/2202.07075",
+      "role": "English tweets stress data collection more than Spanish ones; North America focuses less on awareness than other regions."
+    },
+    {
+      "id": "cecere2015",
+      "short": "Cecere et al. (2015)",
+      "citation": "Cecere, G., Le Guel, F., & Soulié, N. (2015). Perceived Internet privacy concerns on social networks in Europe. Technological Forecasting and Social Change, 96, 277–287.",
+      "url": "https://doi.org/10.1016/j.techfore.2015.01.021",
+      "role": "Eurobarometer 2009, about 22,000 people in 26 EU countries: both cultural and socio-demographic variables, and national data-protection efforts, shape privacy concern."
+    },
+    {
+      "id": "baruh2017",
+      "short": "Baruh et al. (2017)",
+      "citation": "Baruh, L., Secinti, E., & Cemalcilar, Z. (2017). Online privacy concerns and privacy management: A meta-analytical review. Journal of Communication, 67(1), 26–53.",
+      "url": "https://doi.org/10.1111/jcom.12276",
+      "role": "Meta-analysis of 166 studies from 34 countries (n = 75,269): concern does not predict social network use, but does predict less sharing and more protection. Results hold across cultural orientation and legal systems."
+    },
+    {
+      "id": "miltgen2014",
+      "short": "Miltgen & Peyrat-Guillard (2014)",
+      "citation": "Miltgen, C. L., & Peyrat-Guillard, D. (2014). Cultural and generational influences on privacy concerns: a qualitative study in seven European countries. European Journal of Information Systems, 23(2), 103–125.",
+      "url": "https://doi.org/10.1057/ejis.2013.17",
+      "role": "Focus groups in 7 EU countries: a north-south divide on responsibility versus trust; disclosure seen as a choice in the south and as forced in the east. Young people show less concern but more protection."
+    },
+    {
+      "id": "vashistha2018",
+      "short": "Vashistha et al. (2018)",
+      "citation": "Vashistha, A., Anderson, R., & Mare, S. (2018). Examining Security and Privacy Research in Developing Regions. ACM COMPASS 2018.",
+      "url": "https://doi.org/10.1145/3209811.3209818",
+      "role": "Review of 114 papers from 24 venues: five factors shape security and privacy in developing regions: culture, knowledge gaps, unintended technology use, usability and cost, and context. Case studies on phone sharing and surveillance."
+    },
+    {
+      "id": "bada2019",
+      "short": "Bada et al. (2019)",
+      "citation": "Bada, M., von Solms, B., & Agrafiotis, I. (2019). Reviewing National Cybersecurity Awareness for Users and Executives in Africa. arXiv:1910.01005.",
+      "url": "https://arxiv.org/abs/1910.01005",
+      "role": "Focus groups in six African countries: national awareness campaigns are in their infancy, mainly for lack of capacity building. Countries not named in the abstract."
+    },
+    {
+      "id": "williams2016",
+      "short": "Williams (2016)",
+      "citation": "Williams, M. L. (2016). Guardians upon high: An application of routine activities theory to online identity theft in Europe at the country and individual level. British Journal of Criminology, 56(1), 21–48.",
+      "url": "https://orca.cardiff.ac.uk/id/eprint/70423/",
+      "role": "Multi-level analysis of Eurobarometer data: a national cyber security strategy changes how much individual protection matters; public internet access and online auction selling are the riskiest routines for identity theft."
+    }
+  ],
+  "dimensions": [
+    {
+      "id": "protecting",
+      "verb": "PROTECTING",
+      "left": "Fewer protective habits",
+      "right": "More protective habits",
+      "leftDesc": "People report fewer security habits: updates, strong passwords, locking devices, staying alert to threats.",
+      "rightDesc": "People report more security habits, as measured by the SeBIS scale (device securement, password generation, proactive awareness, updating).",
+      "how": "Relative position within Sawaya et al. (2017); exact scores not yet extracted.",
+      "points": [
+        {
+          "c": "392",
+          "pos": 0.12,
+          "study": "sawaya2017",
+          "label": "Lowest of the 7 countries"
+        },
+        {
+          "c": "156",
+          "pos": 0.28,
+          "study": "sawaya2017",
+          "label": "Lower (Asian countries)"
+        },
+        {
+          "c": "410",
+          "pos": 0.28,
+          "study": "sawaya2017",
+          "label": "Lower (Asian countries)"
+        },
+        {
+          "c": "250",
+          "pos": 0.72,
+          "study": "sawaya2017",
+          "label": "Higher than Asian countries"
+        },
+        {
+          "c": "643",
+          "pos": 0.72,
+          "study": "sawaya2017",
+          "label": "Higher than Asian countries"
+        },
+        {
+          "c": "840",
+          "pos": 0.72,
+          "study": "sawaya2017",
+          "label": "Higher than Asian countries"
+        },
+        {
+          "c": "784",
+          "pos": 0.72,
+          "study": "sawaya2017",
+          "label": "Higher than Asian countries"
+        }
+      ],
+      "theme": "security",
+      "title": "Protective habits",
+      "question": "How many everyday security habits do people report?"
+    },
+    {
+      "id": "locking",
+      "verb": "LOCKING",
+      "left": "Phone left unlocked",
+      "right": "Phone locked",
+      "leftDesc": "A large share of people leave their smartphone without a lock screen.",
+      "rightDesc": "Most people protect their smartphone with a PIN, pattern, password or biometrics.",
+      "how": "Share of smartphone users who lock their phone (0–100%). Italy and the UK are exact; the other countries lie somewhere in between.",
+      "points": [
+        {
+          "c": "380",
+          "pos": 0.5,
+          "study": "harbach2016",
+          "label": "50% lock their phone"
+        },
+        {
+          "c": "826",
+          "pos": 0.76,
+          "study": "harbach2016",
+          "label": "76% lock their phone"
+        },
+        {
+          "c": "036",
+          "range": [
+            0.5,
+            0.76
+          ],
+          "study": "harbach2016",
+          "label": "Between 50% and 76% (exact value to be added)"
+        },
+        {
+          "c": "124",
+          "range": [
+            0.5,
+            0.76
+          ],
+          "study": "harbach2016",
+          "label": "Between 50% and 76% (exact value to be added)"
+        },
+        {
+          "c": "276",
+          "range": [
+            0.5,
+            0.76
+          ],
+          "study": "harbach2016",
+          "label": "Between 50% and 76% (exact value to be added)"
+        },
+        {
+          "c": "392",
+          "range": [
+            0.5,
+            0.76
+          ],
+          "study": "harbach2016",
+          "label": "Between 50% and 76% (exact value to be added)"
+        },
+        {
+          "c": "528",
+          "range": [
+            0.5,
+            0.76
+          ],
+          "study": "harbach2016",
+          "label": "Between 50% and 76% (exact value to be added)"
+        },
+        {
+          "c": "840",
+          "range": [
+            0.5,
+            0.76
+          ],
+          "study": "harbach2016",
+          "label": "Between 50% and 76% (exact value to be added)"
+        }
+      ],
+      "theme": "security",
+      "title": "Phone locking",
+      "question": "Do people put a lock screen on their phone?"
+    },
+    {
+      "id": "tradeoff",
+      "verb": "TRADING OFF",
+      "left": "Security first",
+      "right": "Convenience first",
+      "leftDesc": "Inconvenience is rarely given as a reason to skip a security measure.",
+      "rightDesc": "Inconvenience is a common reason to skip a security measure such as a lock screen.",
+      "how": "Relative position within Harbach et al. (2016): which countries cite inconvenience more often.",
+      "points": [
+        {
+          "c": "840",
+          "pos": 0.3,
+          "study": "harbach2016",
+          "label": "Inconvenience cited less often"
+        },
+        {
+          "c": "124",
+          "pos": 0.3,
+          "study": "harbach2016",
+          "label": "Inconvenience cited less often"
+        },
+        {
+          "c": "826",
+          "pos": 0.3,
+          "study": "harbach2016",
+          "label": "Inconvenience cited less often"
+        },
+        {
+          "c": "036",
+          "pos": 0.72,
+          "study": "harbach2016",
+          "label": "Inconvenience cited more often"
+        },
+        {
+          "c": "276",
+          "pos": 0.72,
+          "study": "harbach2016",
+          "label": "Inconvenience cited more often"
+        },
+        {
+          "c": "380",
+          "pos": 0.72,
+          "study": "harbach2016",
+          "label": "Inconvenience cited more often"
+        },
+        {
+          "c": "392",
+          "pos": 0.72,
+          "study": "harbach2016",
+          "label": "Inconvenience cited more often"
+        },
+        {
+          "c": "528",
+          "pos": 0.72,
+          "study": "harbach2016",
+          "label": "Inconvenience cited more often"
+        }
+      ],
+      "theme": "security",
+      "title": "Security vs convenience",
+      "question": "Is inconvenience a reason to skip protection?"
+    },
+    {
+      "id": "knowing",
+      "verb": "KNOWING",
+      "left": "More misconceptions",
+      "right": "Fewer misconceptions",
+      "leftDesc": "More false beliefs about encryption, Wi-Fi, VPNs, malware and passwords.",
+      "rightDesc": "Fewer false beliefs; people are more often accurate (or honestly unsure).",
+      "how": "Relative position within Herbert et al. (2023), 12 representative samples. Germany is the reference group.",
+      "points": [
+        {
+          "c": "156",
+          "pos": 0.3,
+          "study": "herbert2023",
+          "label": "More misconceptions than Western countries"
+        },
+        {
+          "c": "356",
+          "pos": 0.3,
+          "study": "herbert2023",
+          "label": "More misconceptions than Western countries"
+        },
+        {
+          "c": "484",
+          "pos": 0.3,
+          "study": "herbert2023",
+          "label": "More misconceptions than Western countries"
+        },
+        {
+          "c": "682",
+          "pos": 0.3,
+          "study": "herbert2023",
+          "label": "More misconceptions than Western countries"
+        },
+        {
+          "c": "710",
+          "pos": 0.3,
+          "study": "herbert2023",
+          "label": "More misconceptions than Western countries"
+        },
+        {
+          "c": "276",
+          "pos": 0.82,
+          "study": "herbert2023",
+          "label": "Reference group (fewest)"
+        },
+        {
+          "c": "376",
+          "pos": 0.78,
+          "study": "herbert2023",
+          "label": "Closest to Germany"
+        },
+        {
+          "c": "826",
+          "pos": 0.7,
+          "study": "herbert2023",
+          "label": "Fewer misconceptions (Western group)"
+        },
+        {
+          "c": "380",
+          "pos": 0.7,
+          "study": "herbert2023",
+          "label": "Fewer misconceptions (Western group)"
+        },
+        {
+          "c": "616",
+          "pos": 0.7,
+          "study": "herbert2023",
+          "label": "Fewer misconceptions (Western group)"
+        },
+        {
+          "c": "752",
+          "pos": 0.7,
+          "study": "herbert2023",
+          "label": "Fewer misconceptions (Western group)"
+        },
+        {
+          "c": "840",
+          "pos": 0.7,
+          "study": "herbert2023",
+          "label": "Fewer misconceptions (Western group)"
+        }
+      ],
+      "theme": "security",
+      "title": "Accurate beliefs",
+      "question": "How many misconceptions about encryption, Wi-Fi, VPNs, malware?"
+    },
+    {
+      "id": "deciding",
+      "verb": "DECIDING",
+      "left": "Individual judgement",
+      "right": "Follows the social circle",
+      "leftDesc": "Whether to adopt a security tool is a personal decision driven by one's own attitude and awareness.",
+      "rightDesc": "What family, friends and colleagues think and do strongly shapes security choices; people turn to their network for help.",
+      "how": "Relative positions from Dinev et al. (2009), Gyaisey et al. (2019), Herbert et al. (2025) and Redmiles (2019). Not strictly comparable across studies.",
+      "points": [
+        {
+          "c": "840",
+          "pos": 0.22,
+          "study": "dinev2009",
+          "label": "Social norms do not predict adoption"
+        },
+        {
+          "c": "410",
+          "pos": 0.8,
+          "study": "dinev2009",
+          "label": "Social norms predict adoption"
+        },
+        {
+          "c": "566",
+          "pos": 0.78,
+          "study": "gyaisey2019",
+          "label": "Relies on social network for help"
+        },
+        {
+          "c": "288",
+          "pos": 0.68,
+          "study": "gyaisey2019",
+          "label": "Relies on social network, but more reluctant to ask"
+        },
+        {
+          "c": "156",
+          "pos": 0.72,
+          "study": "herbert2025",
+          "label": "Relies more on friends and family for advice (non-WEIRD)"
+        },
+        {
+          "c": "484",
+          "pos": 0.72,
+          "study": "herbert2025",
+          "label": "Relies more on friends and family for advice (non-WEIRD)"
+        },
+        {
+          "c": "682",
+          "pos": 0.72,
+          "study": "herbert2025",
+          "label": "Relies more on friends and family for advice (non-WEIRD)"
+        },
+        {
+          "c": "710",
+          "pos": 0.72,
+          "study": "herbert2025",
+          "label": "Relies more on friends and family for advice (non-WEIRD)"
+        },
+        {
+          "c": "356",
+          "pos": 0.72,
+          "study": "herbert2025",
+          "label": "Relies more on friends and family for advice (non-WEIRD)"
+        },
+        {
+          "c": "276",
+          "pos": 0.3,
+          "study": "herbert2025",
+          "label": "Relies less on friends and family (WEIRD)"
+        },
+        {
+          "c": "826",
+          "pos": 0.3,
+          "study": "herbert2025",
+          "label": "Relies less on friends and family (WEIRD)"
+        },
+        {
+          "c": "376",
+          "pos": 0.3,
+          "study": "herbert2025",
+          "label": "Relies less on friends and family (WEIRD)"
+        },
+        {
+          "c": "380",
+          "pos": 0.3,
+          "study": "herbert2025",
+          "label": "Relies less on friends and family (WEIRD)"
+        },
+        {
+          "c": "616",
+          "pos": 0.3,
+          "study": "herbert2025",
+          "label": "Relies less on friends and family (WEIRD)"
+        },
+        {
+          "c": "752",
+          "pos": 0.3,
+          "study": "herbert2025",
+          "label": "Relies less on friends and family (WEIRD)"
+        },
+        {
+          "c": "076",
+          "pos": 0.75,
+          "study": "redmiles2019",
+          "label": "Asks people they know rather than help pages"
+        },
+        {
+          "c": "704",
+          "pos": 0.75,
+          "study": "redmiles2019",
+          "label": "Asks people they know rather than help pages"
+        }
+      ],
+      "theme": "security",
+      "title": "Social influence",
+      "question": "Do family and friends shape security choices?"
+    },
+    {
+      "id": "complying",
+      "verb": "COMPLYING",
+      "left": "Informal group norms",
+      "right": "Formal rules",
+      "leftDesc": "At work, security follows group habits; collective non-compliance is common.",
+      "rightDesc": "At work, people adopt formal security policies and procedures and comply with them.",
+      "how": "Relative position within Connolly et al. (2019), interview study.",
+      "points": [
+        {
+          "c": "372",
+          "pos": 0.25,
+          "study": "connolly2019",
+          "label": "More group-level non-compliance"
+        },
+        {
+          "c": "840",
+          "pos": 0.78,
+          "study": "connolly2019",
+          "label": "More formal policies, higher compliance"
+        }
+      ],
+      "theme": "security",
+      "title": "Rules at work",
+      "question": "Do employees follow formal security policies?"
+    },
+    {
+      "id": "caring",
+      "verb": "CARING",
+      "left": "Low privacy concern",
+      "right": "High privacy concern",
+      "leftDesc": "Few worries about what social networks and companies do with personal data; targeted ads are welcome.",
+      "rightDesc": "Strong worries about personal data on social networks and about companies' use of it.",
+      "how": "Relative positions within each source study: Wang et al. (2011) US > China > India; Kumaraguru & Cranor (2005) India below US; Krasnova & Veltri (2010) US above Germany in stated concern; Ion et al. (2011) Switzerland above India.",
+      "points": [
+        {
+          "c": "356",
+          "pos": 0.22,
+          "study": "wang2011",
+          "label": "Least concerned of the three"
+        },
+        {
+          "c": "156",
+          "pos": 0.5,
+          "study": "wang2011",
+          "label": "In between; most worried about fake identities"
+        },
+        {
+          "c": "840",
+          "pos": 0.8,
+          "study": "wang2011",
+          "label": "Most concerned of the three"
+        },
+        {
+          "c": "356",
+          "pos": 0.2,
+          "study": "kumaraguru2005",
+          "label": "Less concerned than in similar US studies"
+        },
+        {
+          "c": "840",
+          "pos": 0.75,
+          "study": "kumaraguru2005",
+          "label": "US baseline (higher concern)"
+        },
+        {
+          "c": "840",
+          "pos": 0.72,
+          "study": "krasnova2010",
+          "label": "Higher stated concern than Germany"
+        },
+        {
+          "c": "276",
+          "pos": 0.5,
+          "study": "krasnova2010",
+          "label": "Lower stated concern, but higher perceived risk"
+        },
+        {
+          "c": "756",
+          "pos": 0.72,
+          "study": "ion2011",
+          "label": "Stores less sensitive data in the cloud; more aware"
+        },
+        {
+          "c": "356",
+          "pos": 0.35,
+          "study": "ion2011",
+          "label": "Stores more sensitive data in the cloud"
+        }
+      ],
+      "theme": "privacy",
+      "title": "Privacy concern",
+      "question": "How worried are people about their data on social networks?"
+    },
+    {
+      "id": "framing",
+      "verb": "FRAMING PRIVACY",
+      "left": "Individual right",
+      "right": "Family & community matter",
+      "leftDesc": "Privacy protects the individual; devices and accounts are personal.",
+      "rightDesc": "Privacy is tied to family honor, reputation, modesty and religion; devices are often shared and monitored by family.",
+      "how": "Qualitative: placed only where studies describe the communal framing, relative to the Western 'individual' default the authors contrast it with.",
+      "points": [
+        {
+          "c": "682",
+          "pos": 0.85,
+          "study": "abokhodair2016",
+          "label": "Privacy justified by Islamic teaching, honor and modesty"
+        },
+        {
+          "c": "634",
+          "pos": 0.85,
+          "study": "abokhodair2016",
+          "label": "Privacy and family honor closely linked"
+        },
+        {
+          "c": "356",
+          "pos": 0.8,
+          "study": "sambasivan2018",
+          "label": "Phones shared and monitored by family"
+        },
+        {
+          "c": "586",
+          "pos": 0.8,
+          "study": "sambasivan2018",
+          "label": "Phones shared and monitored by family"
+        },
+        {
+          "c": "050",
+          "pos": 0.8,
+          "study": "sambasivan2018",
+          "label": "Phones shared and monitored by family"
+        }
+      ],
+      "theme": "privacy",
+      "title": "Privacy as community",
+      "question": "Is privacy an individual right, or a matter of family honor and religion?"
+    },
+    {
+      "id": "valuing",
+      "theme": "privacy",
+      "title": "Privacy value",
+      "question": "How much would people need to be paid to give up their data?",
+      "verb": "VALUING",
+      "left": "Values privacy less",
+      "right": "Values privacy more",
+      "leftDesc": "People accept sharing data for little in return; some would even pay to receive ads.",
+      "rightDesc": "People ask for a high price before giving up personal data.",
+      "how": "Relative position within Prince & Wallsten (2022): Germany vs the US and Latin America.",
+      "points": [
+        {
+          "c": "276",
+          "pos": 0.82,
+          "study": "prince2022",
+          "label": "Values privacy most of the six countries"
+        },
+        {
+          "c": "840",
+          "pos": 0.4,
+          "study": "prince2022",
+          "label": "Values privacy less than Germans"
+        },
+        {
+          "c": "076",
+          "pos": 0.4,
+          "study": "prince2022",
+          "label": "Values privacy less than Germans"
+        },
+        {
+          "c": "484",
+          "pos": 0.3,
+          "study": "prince2022",
+          "label": "Values privacy less than Germans; some would pay to receive ads"
+        },
+        {
+          "c": "170",
+          "pos": 0.3,
+          "study": "prince2022",
+          "label": "Values privacy less than Germans; some would pay to receive ads"
+        },
+        {
+          "c": "032",
+          "pos": 0.3,
+          "study": "prince2022",
+          "label": "Values privacy less than Germans; some would pay to receive ads"
+        }
+      ]
+    },
+    {
+      "id": "watching",
+      "verb": "ACCEPTING SURVEILLANCE",
+      "left": "Rejects facial recognition",
+      "right": "Accepts facial recognition",
+      "leftDesc": "Most people reject facial recognition and camera-based identification.",
+      "rightDesc": "Most people accept or welcome facial recognition, mostly for convenience and security.",
+      "how": "Share of respondents accepting facial recognition (0–100%), Kostka et al. (2021).",
+      "points": [
+        {
+          "c": "156",
+          "pos": 0.67,
+          "study": "kostka2021",
+          "label": "67% accept"
+        },
+        {
+          "c": "840",
+          "pos": 0.5,
+          "study": "kostka2021",
+          "label": "50% accept"
+        },
+        {
+          "c": "826",
+          "pos": 0.48,
+          "study": "kostka2021",
+          "label": "48% accept"
+        },
+        {
+          "c": "276",
+          "pos": 0.38,
+          "study": "kostka2021",
+          "label": "38% accept"
+        }
+      ],
+      "theme": "privacy",
+      "title": "Surveillance acceptance",
+      "question": "Do people accept facial recognition?"
+    },
+    {
+      "id": "circumventing",
+      "verb": "CIRCUMVENTING",
+      "left": "Rarely bypasses controls",
+      "right": "Routinely bypasses controls",
+      "leftDesc": "Few people use VPNs or other tools to get around network restrictions.",
+      "rightDesc": "Using VPNs and circumvention tools is everyday practice, often with free tools that carry their own privacy risks.",
+      "how": "Share of users of VPNs and circumvention tools (0–100%). Iran only so far, from grey literature.",
+      "points": [
+        {
+          "c": "364",
+          "pos": 0.61,
+          "study": "iranpoll2025",
+          "label": "About 61% use free VPNs or circumvention tools (state poll, grey literature)"
+        }
+      ],
+      "theme": "privacy",
+      "title": "Bypassing controls",
+      "question": "Do people routinely use VPNs to get around restrictions?"
+    }
+  ],
+  "insights": [
+    {
+      "title": "Culture matters less than expected for phishing and passwords",
+      "text": "The same phishing cues fool people across the five 'Five Eyes' countries, a 12-country experiment finds little effect of cultural orientation, and password choices are comparably weak across language groups. Individual factors (expertise, age, self-control) matter more.",
+      "sources": [
+        "gopavaram2021",
+        "junger",
+        "bonneau2012"
+      ]
+    },
+    {
+      "title": "Culture matters most where other people are involved",
+      "text": "Social influence (South Korea vs US), group norms at work (Ireland vs US), awareness built through participation, hierarchy or relationships (Sweden, France, Tunisia), and privacy tied to family honor and religion (Gulf, South Asia) show the clearest cultural differences. In 12 countries, people in non-WEIRD societies rely more on friends and family for security advice, yet also see them as more likely attackers. On WhatsApp, Saudis worry most about strangers, Indians about colleagues.",
+      "sources": [
+        "dinev2009",
+        "connolly2019",
+        "riahi2025",
+        "abokhodair2016",
+        "sambasivan2018",
+        "haider2026",
+        "herbert2025",
+        "redmiles2019",
+        "dev2020"
+      ]
+    },
+    {
+      "title": "Confidence beats knowledge",
+      "text": "Across 7 countries, how confident people feel about security predicts their behavior better than what they actually know. Training that only adds knowledge may not change much.",
+      "sources": [
+        "sawaya2017"
+      ]
+    },
+    {
+      "title": "Users are not the enemy",
+      "text": "Security researchers have argued for 25 years that skipping security advice is often a rational response to costly, poorly designed measures. Culture changes which costs people weigh (convenience, family, reputation), not whether they weigh them.",
+      "sources": [
+        "adams1999",
+        "herley2009",
+        "harbach2016"
+      ]
+    },
+    {
+      "title": "Experts agree on a short list; the web gives hundreds of tips",
+      "text": "Experts consistently prioritize updates, two-factor authentication and password managers, while non-experts favor antivirus and frequent password changes. Online advice lists 374 behaviors, so prioritizing is the real problem.",
+      "sources": [
+        "ion2015",
+        "busse2019",
+        "redmiles2020"
+      ]
+    },
+    {
+      "title": "Everywhere, people pick the easy protections",
+      "text": "Across 12 countries, people rely on built-in, low-effort defenses like automatic updates and antivirus, while complex privacy tools stay rare. In Kenya and Tanzania, mobile money users value rules like never sharing a PIN but invent convenient workarounds.",
+      "sources": [
+        "herbert2025",
+        "sowon2024",
+        "harbach2016"
+      ]
+    },
+    {
+      "title": "Privacy concern follows wealth, regulation and experience, not just values",
+      "text": "Across 24 countries, people in richer countries worry more about their data being monitored or sold; across 38 countries, regulation explains part of the cultural differences. Germans put a higher price on their data than Americans and Latin Americans, and acceptance of facial recognition ranges from 38% (Germany) to 67% (China). For smart home devices in the US, UK and German-speaking Europe, people who feel protected by regulation see less risk and adopt more.",
+      "sources": [
+        "rho2018",
+        "bellman2004",
+        "prince2022",
+        "kostka2021",
+        "bombik2022"
+      ]
+    },
+    {
+      "title": "Handle 'national culture' with care",
+      "text": "Most studies use Hofstede's dimensions, which are widely criticized as a measure of individual behavior. Reviews also find national culture under-researched in security culture work, and coverage of Africa, Latin America and Iran remains thin. Usable security research itself is skewed toward Western, rich countries, even more than HCI in general.",
+      "sources": [
+        "mcsweeney2002",
+        "uchendu2021",
+        "onumo2017",
+        "africa2026",
+        "hasegawa2024"
+      ]
+    },
+    {
+      "title": "Everyone runs the same privacy calculus, with different weights",
+      "text": "In five countries, people weigh risks against social rewards before sharing, but individualistic countries give the risks more weight. Germans expect more harm from privacy breaches, Americans report more concern yet share more because they trust the provider and the law. Across five Asian-Pacific and US cities, concern is global but responses stay local.",
+      "sources": [
+        "trepte2017",
+        "krasnova2010",
+        "cho2009",
+        "cecere2015"
+      ]
+    },
+    {
+      "title": "At work, culture acts through the organization",
+      "text": "In Sweden and the US, national culture changed most of the links between security governance and knowledge sharing; US firms lean on formal structures. In a phishing exercise with 2,099 employees in Sweden, the US and India, training, awareness and experience mattered, and the authors warn that firm differences can look like national ones.",
+      "sources": [
+        "flores2014",
+        "flores2015",
+        "connolly2019"
+      ]
+    },
+    {
+      "title": "Worry rarely stops people from sharing",
+      "text": "Across 166 studies in 34 countries, privacy concern does not predict social network use, whatever the culture or legal system. In Germany, Great Britain and the US, most people accept personalized services more than the data collection behind them. Models of disclosure built on culture (China vs US, France vs UK) still find that trust and social rewards drive sharing.",
+      "sources": [
+        "baruh2017",
+        "kozyreva2021",
+        "lowry2011",
+        "posey2010",
+        "miltgen2014"
+      ]
+    },
+    {
+      "title": "Outside the West, privacy is shaped by local stakes",
+      "text": "In Bangladesh, mandatory biometric SIM registration raised concerns tied to identity, ownership and trust in the state. In Kenya, loan app users fear most that apps will call their contacts. A review of 114 papers finds culture, knowledge gaps, cost and shared phones shape security in developing regions. In Pakistan, religion, family and gender shape what privacy means and who gets to protect it. In South Africa, mother tongue and home region affect security awareness.",
+      "sources": [
+        "ahmed2017",
+        "munyendo2022",
+        "vashistha2018",
+        "sambasivan2018",
+        "bada2019",
+        "javed2022",
+        "kruger2011"
+      ]
+    },
+    {
+      "title": "Most cybercrime is never reported",
+      "text": "Across the 28 EU countries, half of people feel they cannot protect themselves, 77% do not know how to report a cybercrime and 70% of victims never did. In six EU countries, victims lose more time than money, and people spend more on protection than they lose. Country-level policy matters too: a national cyber security strategy changes how much individual precautions help.",
+      "sources": [
+        "eb499",
+        "riek2016",
+        "williams2016"
+      ]
+    }
+  ]
+}

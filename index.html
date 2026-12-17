@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Cultural Cybersecurity Map</title>
+  <meta name="claude:search" content="Interactive world map of how people in different countries behave toward cybersecurity risk and privacy, based on academic studies. Pick a theme such as surveillance acceptance, privacy concern or phone locking and the map colors countries by what research found; click a country for its profile and compare it with another. Includes expert takeaways and a full bibliography." />
+</head>
+<body>
+  <section class="hero">
+    <div class="top">
+      <h1>The Cultural Cybersecurity Map</h1>
+      <p>How people around the world deal with cyber risk and privacy, according to research.</p>
+    </div>
+    <div id="lenses" class="lenses" role="tablist" aria-label="Choose what the map shows"></div>
+    <div class="stage">
+      <div class="mapbox">
+        <svg id="map" role="img" aria-label="World map"></svg>
+        <div id="legend" class="legend"></div>
+      </div>
+      <aside id="panel" class="panel" aria-live="polite"></aside>
+    </div>
+  </section>
+
+  <section class="below">
+    <h2>What the research says</h2>
+    <div id="insights" class="insights"></div>
+    <details class="refs">
+      <summary>All references (<span id="refcount"></span>)</summary>
+      <div id="refs"></div>
+    </details>
+    <p class="foot">Every point on the map comes from a published source. <span class="badge abstract">abstract</span> read in the paper's abstract · <span class="badge secondary">secondary</span> reported by another publication · <span class="badge grey">grey</span> not peer-reviewed. Countries in plain beige have no study yet on that theme. Concept inspired by Erin Meyer's <em>The Culture Map</em>.</p>
+  </section>
+  <div class="tip" id="tip"></div>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
